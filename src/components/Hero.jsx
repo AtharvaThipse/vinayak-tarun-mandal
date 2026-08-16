@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section
       className="hero"
-      style={{ backgroundImage: 'url("/assets/banner.png")' }}
+      style={{ backgroundImage: 'url("/assets/hero-banner.jpg")' }}
       aria-labelledby="hero-title"
     >
       <div className="hero-overlay" />

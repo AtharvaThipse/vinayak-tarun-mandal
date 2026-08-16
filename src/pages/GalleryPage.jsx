@@ -191,6 +191,10 @@ function GalleryPage() {
       type: "video",
       src: "/assets/video-11.mp4",
     },
+    {
+      type: "video",
+      src: "/assets/video-12.mp4",
+    },
 
   ];
 

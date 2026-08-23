@@ -105,12 +105,6 @@ export const translations = {
           description: "कार्यक्रम व उपक्रमांमध्ये समन्वय.",
           image: "/assets/committee/member2.jpeg",
         },
-        {
-          name: "खजिनदार",
-          role: "खजिनदार",
-          description: "प्रशासकीय कामकाज आणि नियोजन.",
-          image: "/assets/committee/member3.jpeg",
-        },
       ],
     },
 
@@ -337,13 +331,6 @@ export const translations = {
           description:
             "Coordination of programs and initiatives.",
           image: "/assets/committee/member2.jpeg",
-        },
-        {
-          name: "Treasurer",
-          role: "Treasurer",
-          description:
-            "Administrative work and planning.",
-          image: "/assets/committee/member3.jpeg",
         },
       ],
     },
